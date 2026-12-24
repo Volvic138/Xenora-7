@@ -23,7 +23,7 @@ const { chromium } = require("playwright-core"),
     });
     await p.goto(
       pathToFileURL(
-        require("path").resolve("../Xenora-7 - Der verlorene Planet.html"),
+        require("path").resolve(__dirname, "..", "Xenora-7 - Der verlorene Planet.html"),
       ).href,
     );
     p.setDefaultTimeout(15000);
